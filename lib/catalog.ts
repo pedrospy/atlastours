@@ -1,9 +1,9 @@
 export const siteConfig = {
-  name: "Arganis Nomad",
-  whatsappName: "Arganis Nomad",
+  name: "Red Nomad",
+  whatsappName: "Red Nomad",
   phone: "+212634411760",
   whatsapp: "212634411760",
-  email: "contact@arganisnomad.ma",
+  email: "contact@rednomad.ma",
   googleRating: 4.9,
   reviewCount: 36,
   travelers: 300,

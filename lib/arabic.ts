@@ -6,7 +6,7 @@ export const decorativePhrases = {
     text: "Welcome",
   },
   saharaTravel: {
-    text: "Arganis Nomad",
+    text: "Red Nomad",
   },
   authenticJourney: {
     text: "Authentic Journey",

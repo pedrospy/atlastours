@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const dict = getDictionary(locale);
   return {
-    title: `${dict.circuits.title} | Arganis Nomad`,
+    title: `${dict.circuits.title} | Red Nomad`,
     description: dict.circuits.description,
     openGraph: {
       title: dict.circuits.title,
