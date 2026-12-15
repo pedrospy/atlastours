@@ -368,6 +368,7 @@ export const en: Dictionary = {
     breadcrumbHome: "Home",
     breadcrumbAll: "All experiences",
     about: "About this trip",
+    video: "Excursion video",
     highlights: "Highlights",
     itinerary: "Day-by-day itinerary",
     included: "Included",

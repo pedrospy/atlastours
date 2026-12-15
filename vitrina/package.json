@@ -8,6 +8,7 @@
     "vercel-build": "prisma generate && ([ -z \"$DATABASE_URL\" ] || (prisma db push --skip-generate && node prisma/seed.mjs --if-missing)) && next build",
     "start": "next start -p 3040",
     "typecheck": "tsc --noEmit",
+    "db:up": "prisma dev -d -n vitrina",
     "db:push": "prisma db push",
     "db:seed": "node prisma/seed.mjs",
     "postinstall": "prisma generate"

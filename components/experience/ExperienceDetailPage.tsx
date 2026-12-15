@@ -18,6 +18,7 @@ import {
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { BookingForm, type BookingFormConfig } from "@/components/booking/BookingForm";
+import { ExperienceVideo } from "@/components/experience/ExperienceVideo";
 import { getWhatsAppUrl, siteConfig } from "@/lib/catalog";
 import type { ExperienceDetailContent } from "@/lib/experiences/types";
 import { getTwoTravelerTotal } from "@/lib/experiences/pricing";
@@ -45,6 +46,7 @@ type Props = {
   listAnchor: "#excursions" | "/excursions" | "#circuits" | "/circuits" | "#destinations";
   listLabel: string;
   booking?: BookingFormConfig;
+  video?: string;
 };
 
 export function ExperienceDetailPage({
@@ -57,6 +59,7 @@ export function ExperienceDetailPage({
   listAnchor,
   listLabel,
   booking,
+  video,
 }: Props) {
   const dict = useDictionary();
   const { locale } = useLocale();
@@ -157,6 +160,9 @@ export function ExperienceDetailPage({
       <section className="section-padding bg-sand-50">
         <div className="container-wide grid gap-12 lg:grid-cols-[1fr_340px]">
           <div className="space-y-14">
+            {video ? (
+              <ExperienceVideo src={video} title={cardTitle} label={t.video} poster={item.image} />
+            ) : null}
             <motion.div initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
               <h2 className="font-display text-2xl font-bold text-midnight sm:text-3xl">{t.about}</h2>
               <div className="ornament-divider !mx-0 !max-w-[120px]" />

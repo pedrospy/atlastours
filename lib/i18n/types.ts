@@ -130,6 +130,7 @@ export type Dictionary = {
     breadcrumbHome: string;
     breadcrumbAll: string;
     about: string;
+    video: string;
     highlights: string;
     itinerary: string;
     included: string;

@@ -12,6 +12,7 @@ import type { ExcursionId } from "@/lib/excursions/types";
 import { getAddonsForExperience } from "@/lib/booking/addons";
 import { isOnlinePaymentEnabled } from "@/lib/payments/config";
 import { ExperienceJsonLd } from "@/components/seo/ExperienceJsonLd";
+import { excursionVideos } from "@/lib/excursions/videos";
 
 type Props = {
   params: Promise<{ locale: string; slug: string }>;
@@ -70,6 +71,7 @@ export default async function ExcursionPage({ params }: Props) {
         detail={detail}
         cardTitle={card.title}
         badge={card.badge}
+        video={excursionVideos[excursion.id as ExcursionId]}
         booking={{
           kind: "excursion",
           slug: excursion.slug,

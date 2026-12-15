@@ -18,9 +18,10 @@ type Props = {
   cardTitle: string;
   badge: string;
   booking?: BookingFormConfig;
+  video?: string;
 };
 
-export function ExcursionDetailPage({ excursion, detail, cardTitle, badge, booking }: Props) {
+export function ExcursionDetailPage({ excursion, detail, cardTitle, badge, booking, video }: Props) {
   const dict = useDictionary();
 
   return (
@@ -33,6 +34,7 @@ export function ExcursionDetailPage({ excursion, detail, cardTitle, badge, booki
       listAnchor="/excursions"
       listLabel={dict.excursions.viewAll}
       booking={booking}
+      video={video}
     />
   );
 }

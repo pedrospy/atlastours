@@ -106,11 +106,13 @@ function PhoneMockup() {
 }
 
 export default async function HomePage() {
-  const examples = await db.site.findMany({
-    where: { status: "PUBLISHED" },
-    orderBy: { publishedAt: "desc" },
-    take: 6,
-  });
+  const examples = await db.site
+    .findMany({
+      where: { status: "PUBLISHED" },
+      orderBy: { publishedAt: "desc" },
+      take: 6,
+    })
+    .catch(() => []);
   const me = owner();
 
   return (
